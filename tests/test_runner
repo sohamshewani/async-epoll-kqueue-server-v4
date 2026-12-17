@@ -1,0 +1,10 @@
+// This is a simple test runner for the async-epoll-kqueue-server. It runs all unit tests and integration tests.
+
+#include <gtest/gtest.h>
+#include <iostream>
+
+int main(int argc, char **argv) {
+    ::testing::InitGoogleTest(&argc, argv);
+    int ret = RUN_ALL_TESTS();
+    return ret;
+}
